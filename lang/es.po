@@ -1,0 +1,416 @@
+# Spanish translation for BPMenu LXDE.
+# Copyright (C) 2026 GNULinuxBP
+# This file is distributed under the same license as the BPMenu LXDE package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: BPMenu LXDE\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-25 03:06+0000\n"
+"PO-Revision-Date: 2026-11-22 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/actions.c:113
+msgid "  Properties"
+msgstr "  Propiedades"
+
+#: src/actions.c:114
+msgid "  Add to desktop"
+msgstr "  Añadir al escritorio"
+
+#: src/actions.c:116
+msgid "✕  Remove from favorites"
+msgstr "✕  Quitar de favoritos"
+
+#: src/actions.c:117
+msgid "★  Add to favorites"
+msgstr "★  Agregar a favoritos"
+
+#: src/actions.c:220
+msgid "Run"
+msgstr "Ejecutar"
+
+#: src/actions.c:221 src/settings_shortcuts.c:93 src/settings_shortcuts.c:123
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: src/actions.c:222
+msgid "_Run"
+msgstr "_Ejecutar"
+
+#: src/actions.c:226
+msgid "Enter a command..."
+msgstr "Ingresa un comando..."
+
+#: src/apps.c:31
+msgid "Classic"
+msgstr "Clásico"
+
+#: src/apps.c:32
+msgid "Tiles"
+msgstr "Mosaicos"
+
+#: src/apps.c:33
+msgid "Centered"
+msgstr "Centrado"
+
+#: src/apps.c:34
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+#: src/apps.c:35
+msgid "Cascade"
+msgstr "En cascada"
+
+#: src/apps.c:36
+msgid "Tabbed"
+msgstr "Con pestañas"
+
+#: src/apps.c:37
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: src/apps.c:41
+msgid "Internet"
+msgstr "Internet"
+
+#: src/apps.c:42
+msgid "Sound & Video"
+msgstr "Sonido y Vídeo"
+
+#: src/apps.c:43
+msgid "Programming"
+msgstr "Programación"
+
+#: src/apps.c:44
+msgid "Office"
+msgstr "Oficina"
+
+#: src/apps.c:45
+msgid "Graphics"
+msgstr "Gráficos"
+
+#: src/apps.c:46
+msgid "Games"
+msgstr "Juegos"
+
+#: src/apps.c:47
+msgid "Education"
+msgstr "Educación"
+
+#: src/apps.c:48
+msgid "Science"
+msgstr "Ciencia"
+
+#: src/apps.c:49
+msgid "Preferences"
+msgstr "Preferencias"
+
+#: src/apps.c:50
+msgid "System Tools"
+msgstr "Herramientas del sistema"
+
+#: src/apps.c:51
+msgid "Accessories"
+msgstr "Accesorios"
+
+#: src/apps.c:222
+msgid "No applications"
+msgstr "Sin aplicaciones"
+
+#: src/apps.c:224 src/style_cascade.c:88
+msgid "No favorites yet"
+msgstr "Sin favoritos aún"
+
+#: src/apps.c:228 src/style_cascade.c:93
+msgid "No recent items"
+msgstr "Sin elementos recientes"
+
+#: src/i18n.c:180
+msgid "Automatic (based on system)"
+msgstr "Automático (según el sistema)"
+
+#: src/resize.c:194
+msgid "Drag to resize"
+msgstr "Arrastrar para cambiar el tamaño"
+
+#: src/settings.c:208
+msgid "Configure BPMenu LXDE"
+msgstr "Configurar BPMenu LXDE"
+
+#: src/settings.c:210
+msgid "_Close"
+msgstr "_Cerrar"
+
+#: src/settings.c:218
+msgid "Menu"
+msgstr "Menú"
+
+#: src/settings.c:219
+msgid "Shortcuts"
+msgstr "Atajos"
+
+#: src/settings.c:220
+msgid "Fullscreen background"
+msgstr "Fondo de pantalla completa"
+
+#: src/settings.c:221
+msgid "General"
+msgstr "General"
+
+#: src/settings.c:224
+msgid "Menu style:"
+msgstr "Estilo de menú:"
+
+#: src/settings.c:233
+msgid "List icon size:"
+msgstr "Tamaño de íconos de lista:"
+
+#: src/settings.c:234
+msgid "Grid columns (0 = automatic):"
+msgstr "Columnas de la cuadrícula (0 = automático):"
+
+#: src/settings.c:235
+msgid "Recent items to remember:"
+msgstr "Elementos recientes a recordar:"
+
+#: src/settings.c:236
+msgid "Open categories on mouse hover"
+msgstr "Abrir categorías al pasar el mouse"
+
+#: src/settings.c:239
+msgid "Menu size (0 = automatic):"
+msgstr "Tamaño del menú (0 = automático):"
+
+#: src/settings.c:240
+msgid "Width:"
+msgstr "Ancho:"
+
+#: src/settings.c:241
+msgid "Height:"
+msgstr "Alto:"
+
+#: src/settings.c:244
+msgid "Fullscreen mode background:"
+msgstr "Fondo del modo pantalla completa:"
+
+#: src/settings.c:247
+msgid "Automatic (pcmanfm wallpaper)"
+msgstr "Automático (fondo de pcmanfm)"
+
+#: src/settings.c:248
+msgid "Custom image"
+msgstr "Imagen personalizada"
+
+#: src/settings.c:249
+msgid "Solid color"
+msgstr "Color sólido"
+
+#: src/settings.c:253
+msgid "Select background image"
+msgstr "Seleccionar imagen de fondo"
+
+#: src/settings.c:256
+msgid "Images"
+msgstr "Imágenes"
+
+#: src/settings.c:267
+msgid "Background dimming (%):"
+msgstr "Oscurecer fondo (%):"
+
+#: src/settings.c:269
+msgid "Blur the background"
+msgstr "Desenfocar el fondo"
+
+#: src/settings.c:276
+msgid "Menu button icon:"
+msgstr "Ícono del botón de menú:"
+
+#: src/settings.c:277
+msgid "Select icon"
+msgstr "Seleccionar ícono"
+
+#: src/settings.c:279
+msgid "Images (PNG, SVG, XPM)"
+msgstr "Imágenes (PNG, SVG, XPM)"
+
+#: src/settings.c:294
+msgid "Keyboard shortcut:"
+msgstr "Atajo de teclado:"
+
+#: src/settings.c:295
+msgid "Super key (⊞) opens and closes the menu"
+msgstr "Tecla Super (⊞) abre y cierra el menú"
+
+#: src/settings.c:297
+msgid "May conflict with other system shortcuts."
+msgstr "Puede causar conflictos con otros atajos del sistema."
+
+#: src/settings_shortcuts.c:91
+msgid "Select folder"
+msgstr "Seleccionar carpeta"
+
+#: src/settings_shortcuts.c:93 src/settings_shortcuts.c:123
+msgid "_OK"
+msgstr "_Aceptar"
+
+#: src/settings_shortcuts.c:121
+msgid "Edit shortcut"
+msgstr "Editar atajo"
+
+#: src/settings_shortcuts.c:143
+msgid "Browse..."
+msgstr "Examinar..."
+
+#: src/settings_shortcuts.c:146
+msgid "Name:"
+msgstr "Nombre:"
+
+#: src/settings_shortcuts.c:146
+msgid "Folder or address:"
+msgstr "Carpeta o dirección:"
+
+#: src/settings_shortcuts.c:146
+msgid "Icon:"
+msgstr "Ícono:"
+
+#: src/settings_shortcuts.c:279
+msgid "Name"
+msgstr "Nombre"
+
+#: src/settings_shortcuts.c:289
+msgid "Path"
+msgstr "Ruta"
+
+#: src/settings_shortcuts.c:302
+msgid "Add..."
+msgstr "Agregar..."
+
+#: src/settings_shortcuts.c:303
+msgid "Edit..."
+msgstr "Editar..."
+
+#: src/settings_shortcuts.c:304
+msgid "Remove"
+msgstr "Quitar"
+
+#: src/settings_shortcuts.c:305
+msgid "Up"
+msgstr "Subir"
+
+#: src/settings_shortcuts.c:308
+msgid "Down"
+msgstr "Bajar"
+
+#: src/settings_shortcuts.c:309
+msgid "Defaults"
+msgstr "Restaurar"
+
+#: src/shortcuts.c:31
+msgid "Home folder"
+msgstr "Carpeta personal"
+
+#: src/shortcuts.c:32
+msgid "Documents"
+msgstr "Documentos"
+
+#: src/shortcuts.c:33
+msgid "Pictures"
+msgstr "Imágenes"
+
+#: src/shortcuts.c:34
+msgid "Music"
+msgstr "Música"
+
+#: src/shortcuts.c:35
+msgid "Videos"
+msgstr "Vídeos"
+
+#: src/shortcuts.c:36
+msgid "Downloads"
+msgstr "Descargas"
+
+#: src/style_cascade.c:88 src/style_classic.c:239 src/style_fullscreen.c:211
+#: src/style_tabbed.c:100 src/style_tiles.c:70 src/widgets.c:389
+msgid "Favorites"
+msgstr "Favoritos"
+
+#: src/style_cascade.c:93 src/style_fullscreen.c:211 src/style_tabbed.c:106
+#: src/widgets.c:390
+msgid "Recent"
+msgstr "Recientes"
+
+#: src/style_cascade.c:106
+msgid "Places"
+msgstr "Lugares"
+
+#: src/style_cascade.c:121 src/style_classic.c:267 src/style_fullscreen.c:188
+#: src/style_tabbed.c:86 src/style_tiles.c:55 src/widgets.c:460
+msgid "Run..."
+msgstr "Ejecutar..."
+
+#: src/style_cascade.c:124 src/style_classic.c:270 src/style_tabbed.c:89
+#: src/style_tiles.c:52 src/widgets.c:456
+msgid "Log out"
+msgstr "Salir"
+
+#: src/style_centered.c:63
+msgid "Pinned"
+msgstr "Anclados"
+
+#: src/style_centered.c:64
+msgid "All apps  ›"
+msgstr "Todas las aplicaciones  ›"
+
+#: src/style_centered.c:73
+msgid "Recommended"
+msgstr "Recomendados"
+
+#: src/style_centered.c:81
+msgid "‹  Back"
+msgstr "‹  Atrás"
+
+#: src/style_classic.c:49 src/style_classic.c:204
+msgid "☰  All apps"
+msgstr "☰  Todas las apps"
+
+#: src/style_classic.c:65
+msgid "←  Categories"
+msgstr "←  Categorías"
+
+#: src/style_fullscreen.c:191
+msgid "Power off / Log out"
+msgstr "Apagar / Salir"
+
+#: src/style_fullscreen.c:211 src/widgets.c:640
+msgid "All"
+msgstr "Todas"
+
+#: src/style_tabbed.c:69
+msgid "←  Applications"
+msgstr "←  Aplicaciones"
+
+#: src/style_tabbed.c:104
+msgid "Applications"
+msgstr "Aplicaciones"
+
+#: src/style_tabbed.c:109
+msgid "Leave"
+msgstr "Salir"
+
+#: src/widgets.c:392
+msgid "All applications"
+msgstr "Todas las aplicaciones"
+
+#: src/widgets.c:470
+msgid "Search programs..."
+msgstr "Buscar programas..."
+
+#: src/widgets.c:667
+msgid "All categories"
+msgstr "Todas las categorías"

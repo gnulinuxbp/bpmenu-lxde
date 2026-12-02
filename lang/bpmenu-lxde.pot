@@ -1,0 +1,417 @@
+# Translation template for BPMenu LXDE.
+# Copyright (C) 2026 GNULinuxBP
+# This file is distributed under the same license as the BPMenu LXDE package.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: BPMenu LXDE\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-25 03:06+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/actions.c:113
+msgid "  Properties"
+msgstr ""
+
+#: src/actions.c:114
+msgid "  Add to desktop"
+msgstr ""
+
+#: src/actions.c:116
+msgid "✕  Remove from favorites"
+msgstr ""
+
+#: src/actions.c:117
+msgid "★  Add to favorites"
+msgstr ""
+
+#: src/actions.c:220
+msgid "Run"
+msgstr ""
+
+#: src/actions.c:221 src/settings_shortcuts.c:93 src/settings_shortcuts.c:123
+msgid "_Cancel"
+msgstr ""
+
+#: src/actions.c:222
+msgid "_Run"
+msgstr ""
+
+#: src/actions.c:226
+msgid "Enter a command..."
+msgstr ""
+
+#: src/apps.c:31
+msgid "Classic"
+msgstr ""
+
+#: src/apps.c:32
+msgid "Tiles"
+msgstr ""
+
+#: src/apps.c:33
+msgid "Centered"
+msgstr ""
+
+#: src/apps.c:34
+msgid "Fullscreen"
+msgstr ""
+
+#: src/apps.c:35
+msgid "Cascade"
+msgstr ""
+
+#: src/apps.c:36
+msgid "Tabbed"
+msgstr ""
+
+#: src/apps.c:37
+msgid "Sidebar"
+msgstr ""
+
+#: src/apps.c:41
+msgid "Internet"
+msgstr ""
+
+#: src/apps.c:42
+msgid "Sound & Video"
+msgstr ""
+
+#: src/apps.c:43
+msgid "Programming"
+msgstr ""
+
+#: src/apps.c:44
+msgid "Office"
+msgstr ""
+
+#: src/apps.c:45
+msgid "Graphics"
+msgstr ""
+
+#: src/apps.c:46
+msgid "Games"
+msgstr ""
+
+#: src/apps.c:47
+msgid "Education"
+msgstr ""
+
+#: src/apps.c:48
+msgid "Science"
+msgstr ""
+
+#: src/apps.c:49
+msgid "Preferences"
+msgstr ""
+
+#: src/apps.c:50
+msgid "System Tools"
+msgstr ""
+
+#: src/apps.c:51
+msgid "Accessories"
+msgstr ""
+
+#: src/apps.c:222
+msgid "No applications"
+msgstr ""
+
+#: src/apps.c:224 src/style_cascade.c:88
+msgid "No favorites yet"
+msgstr ""
+
+#: src/apps.c:228 src/style_cascade.c:93
+msgid "No recent items"
+msgstr ""
+
+#: src/i18n.c:180
+msgid "Automatic (based on system)"
+msgstr ""
+
+#: src/resize.c:194
+msgid "Drag to resize"
+msgstr ""
+
+#: src/settings.c:208
+msgid "Configure BPMenu LXDE"
+msgstr ""
+
+#: src/settings.c:210
+msgid "_Close"
+msgstr ""
+
+#: src/settings.c:218
+msgid "Menu"
+msgstr ""
+
+#: src/settings.c:219
+msgid "Shortcuts"
+msgstr ""
+
+#: src/settings.c:220
+msgid "Fullscreen background"
+msgstr ""
+
+#: src/settings.c:221
+msgid "General"
+msgstr ""
+
+#: src/settings.c:224
+msgid "Menu style:"
+msgstr ""
+
+#: src/settings.c:233
+msgid "List icon size:"
+msgstr ""
+
+#: src/settings.c:234
+msgid "Grid columns (0 = automatic):"
+msgstr ""
+
+#: src/settings.c:235
+msgid "Recent items to remember:"
+msgstr ""
+
+#: src/settings.c:236
+msgid "Open categories on mouse hover"
+msgstr ""
+
+#: src/settings.c:239
+msgid "Menu size (0 = automatic):"
+msgstr ""
+
+#: src/settings.c:240
+msgid "Width:"
+msgstr ""
+
+#: src/settings.c:241
+msgid "Height:"
+msgstr ""
+
+#: src/settings.c:244
+msgid "Fullscreen mode background:"
+msgstr ""
+
+#: src/settings.c:247
+msgid "Automatic (pcmanfm wallpaper)"
+msgstr ""
+
+#: src/settings.c:248
+msgid "Custom image"
+msgstr ""
+
+#: src/settings.c:249
+msgid "Solid color"
+msgstr ""
+
+#: src/settings.c:253
+msgid "Select background image"
+msgstr ""
+
+#: src/settings.c:256
+msgid "Images"
+msgstr ""
+
+#: src/settings.c:267
+msgid "Background dimming (%):"
+msgstr ""
+
+#: src/settings.c:269
+msgid "Blur the background"
+msgstr ""
+
+#: src/settings.c:276
+msgid "Menu button icon:"
+msgstr ""
+
+#: src/settings.c:277
+msgid "Select icon"
+msgstr ""
+
+#: src/settings.c:279
+msgid "Images (PNG, SVG, XPM)"
+msgstr ""
+
+#: src/settings.c:294
+msgid "Keyboard shortcut:"
+msgstr ""
+
+#: src/settings.c:295
+msgid "Super key (⊞) opens and closes the menu"
+msgstr ""
+
+#: src/settings.c:297
+msgid "May conflict with other system shortcuts."
+msgstr ""
+
+#: src/settings_shortcuts.c:91
+msgid "Select folder"
+msgstr ""
+
+#: src/settings_shortcuts.c:93 src/settings_shortcuts.c:123
+msgid "_OK"
+msgstr ""
+
+#: src/settings_shortcuts.c:121
+msgid "Edit shortcut"
+msgstr ""
+
+#: src/settings_shortcuts.c:143
+msgid "Browse..."
+msgstr ""
+
+#: src/settings_shortcuts.c:146
+msgid "Name:"
+msgstr ""
+
+#: src/settings_shortcuts.c:146
+msgid "Folder or address:"
+msgstr ""
+
+#: src/settings_shortcuts.c:146
+msgid "Icon:"
+msgstr ""
+
+#: src/settings_shortcuts.c:279
+msgid "Name"
+msgstr ""
+
+#: src/settings_shortcuts.c:289
+msgid "Path"
+msgstr ""
+
+#: src/settings_shortcuts.c:302
+msgid "Add..."
+msgstr ""
+
+#: src/settings_shortcuts.c:303
+msgid "Edit..."
+msgstr ""
+
+#: src/settings_shortcuts.c:304
+msgid "Remove"
+msgstr ""
+
+#: src/settings_shortcuts.c:305
+msgid "Up"
+msgstr ""
+
+#: src/settings_shortcuts.c:308
+msgid "Down"
+msgstr ""
+
+#: src/settings_shortcuts.c:309
+msgid "Defaults"
+msgstr ""
+
+#: src/shortcuts.c:31
+msgid "Home folder"
+msgstr ""
+
+#: src/shortcuts.c:32
+msgid "Documents"
+msgstr ""
+
+#: src/shortcuts.c:33
+msgid "Pictures"
+msgstr ""
+
+#: src/shortcuts.c:34
+msgid "Music"
+msgstr ""
+
+#: src/shortcuts.c:35
+msgid "Videos"
+msgstr ""
+
+#: src/shortcuts.c:36
+msgid "Downloads"
+msgstr ""
+
+#: src/style_cascade.c:88 src/style_classic.c:239 src/style_fullscreen.c:211
+#: src/style_tabbed.c:100 src/style_tiles.c:70 src/widgets.c:389
+msgid "Favorites"
+msgstr ""
+
+#: src/style_cascade.c:93 src/style_fullscreen.c:211 src/style_tabbed.c:106
+#: src/widgets.c:390
+msgid "Recent"
+msgstr ""
+
+#: src/style_cascade.c:106
+msgid "Places"
+msgstr ""
+
+#: src/style_cascade.c:121 src/style_classic.c:267 src/style_fullscreen.c:188
+#: src/style_tabbed.c:86 src/style_tiles.c:55 src/widgets.c:460
+msgid "Run..."
+msgstr ""
+
+#: src/style_cascade.c:124 src/style_classic.c:270 src/style_tabbed.c:89
+#: src/style_tiles.c:52 src/widgets.c:456
+msgid "Log out"
+msgstr ""
+
+#: src/style_centered.c:63
+msgid "Pinned"
+msgstr ""
+
+#: src/style_centered.c:64
+msgid "All apps  ›"
+msgstr ""
+
+#: src/style_centered.c:73
+msgid "Recommended"
+msgstr ""
+
+#: src/style_centered.c:81
+msgid "‹  Back"
+msgstr ""
+
+#: src/style_classic.c:49 src/style_classic.c:204
+msgid "☰  All apps"
+msgstr ""
+
+#: src/style_classic.c:65
+msgid "←  Categories"
+msgstr ""
+
+#: src/style_fullscreen.c:191
+msgid "Power off / Log out"
+msgstr ""
+
+#: src/style_fullscreen.c:211 src/widgets.c:640
+msgid "All"
+msgstr ""
+
+#: src/style_tabbed.c:69
+msgid "←  Applications"
+msgstr ""
+
+#: src/style_tabbed.c:104
+msgid "Applications"
+msgstr ""
+
+#: src/style_tabbed.c:109
+msgid "Leave"
+msgstr ""
+
+#: src/widgets.c:392
+msgid "All applications"
+msgstr ""
+
+#: src/widgets.c:470
+msgid "Search programs..."
+msgstr ""
+
+#: src/widgets.c:667
+msgid "All categories"
+msgstr ""
